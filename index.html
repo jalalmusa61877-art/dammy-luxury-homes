@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09172e">
+  <title>DammyLuxuryHomes | Luxury Stays & Experiences</title>
+  <meta name="description" content="Discover luxury shortlets, beach houses, cars and boat experiences with DammyLuxuryHomes.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 Lagos, Abuja & Beyond</span>
+      <a href="tel:09010724342">☎ 09010724342</a>
+      <span class="top-email">✉ Luxury Stays & Experiences</span>
+      <div class="social-links">
+        <a href="#">TikTok</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">⌂</span>
+        <span>
+          <strong>DammyLuxuryHomes</strong>
+          <small>SHORTLETS • LUXURY APARTMENTS</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#apartments">Apartments</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="nav-book">Book Now ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">LUXURY SHORTLETS IN NIGERIA</span>
+        <h1>Stay in Comfort.<br>Live in <span>Luxury.</span></h1>
+        <p>Discover exceptional apartments, exclusive beach houses and unforgettable luxury experiences.</p>
+        <div class="hero-buttons">
+          <a href="#apartments" class="btn btn-gold">Explore Apartments ↗</a>
+          <a href="#services" class="btn btn-outline">Explore Experiences</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container">
+        <form class="booking-bar" id="searchForm">
+          <div class="booking-field">
+            <label for="checkin">CHECK-IN</label>
+            <input type="date" id="checkin" required>
+          </div>
+          <div class="booking-field">
+            <label for="checkout">CHECK-OUT</label>
+            <input type="date" id="checkout" required>
+          </div>
+          <div class="booking-field">
+            <label for="guests">GUESTS</label>
+            <select id="guests">
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6+ Guests</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label for="rooms">ROOMS</label>
+            <select id="rooms">
+              <option>1 Room</option>
+              <option>2 Rooms</option>
+              <option>3 Rooms</option>
+              <option>4+ Rooms</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold search-btn">Search Now →</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section apartments-section" id="apartments">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">DISCOVER YOUR NEXT STAY</span>
+            <h2>Our Luxury Apartments</h2>
+            <p>Carefully selected spaces designed around comfort and elegance.</p>
+          </div>
+          <a href="#apartments" class="text-link">Explore All Properties ↗</a>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Properties</button>
+          <button class="filter-btn" data-filter="lagos">Lagos</button>
+          <button class="filter-btn" data-filter="abuja">Abuja</button>
+          <button class="filter-btn" data-filter="beach">Beach Houses</button>
+        </div>
+
+        <div class="property-grid" id="propertyGrid">
+
+          <article class="property-card" data-category="lagos">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Luxury apartment living room">
+              <span class="property-tag">POPULAR</span>
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Victoria Island, Lagos</span>
+              <h3>Royal Residence</h3>
+              <div class="property-details">🛏 3 Bedrooms &nbsp; 🚿 3 Baths &nbsp; 👥 6 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦180,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="Royal Residence">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card" data-category="lagos">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern luxury apartment">
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Lekki Phase 1, Lagos</span>
+              <h3>Grand Residence</h3>
+              <div class="property-details">🛏 2 Bedrooms &nbsp; 🚿 2 Baths &nbsp; 👥 4 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦120,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="Grand Residence">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card" data-category="lagos">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Luxury bedroom">
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Ikoyi, Lagos</span>
+              <h3>White Pearl</h3>
+              <div class="property-details">🛏 3 Bedrooms &nbsp; 🚿 3 Baths &nbsp; 👥 6 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦200,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="White Pearl">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card" data-category="lagos">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Elegant apartment interior">
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Ajah, Lagos</span>
+              <h3>Comfort Suite</h3>
+              <div class="property-details">🛏 2 Bedrooms &nbsp; 🚿 2 Baths &nbsp; 👥 4 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦85,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="Comfort Suite">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card" data-category="abuja">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=85" alt="Luxury residence">
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Abuja, Nigeria</span>
+              <h3>Golden Haven</h3>
+              <div class="property-details">🛏 3 Bedrooms &nbsp; 🚿 3 Baths &nbsp; 👥 6 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦150,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="Golden Haven">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card" data-category="beach">
+            <div class="property-image">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Modern luxury holiday home">
+              <span class="property-tag">EXCLUSIVE</span>
+              <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+            </div>
+            <div class="property-info">
+              <span class="location">📍 Lagos, Nigeria</span>
+              <h3>Coastal Escape</h3>
+              <div class="property-details">🛏 4 Bedrooms &nbsp; 🚿 4 Baths &nbsp; 👥 8 Guests</div>
+              <div class="property-bottom">
+                <p><strong>₦250,000</strong> <small>/ night</small></p>
+                <button class="details-btn" data-property="Coastal Escape">View Details ↗</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">MORE THAN JUST A STAY</span>
+            <h2>Explore Our Experiences</h2>
+            <p>Luxury goes beyond the apartment.</p>
+          </div>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Luxury shortlet">
+            <div><span>01 / STAYS</span><h3>Luxury Shortlets</h3><p>Beautiful spaces for relaxation and unforgettable stays.</p><a href="#apartments">Explore Stays ↗</a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85" alt="Luxury car">
+            <div><span>02 / MOBILITY</span><h3>Luxury Car Rentals</h3><p>Travel around in comfort and style.</p><a href="#contact">Enquire Now ↗</a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&w=900&q=85" alt="Luxury yacht">
+            <div><span>03 / EXPERIENCES</span><h3>Boat & Yacht Trips</h3><p>Enjoy special moments on the water.</p><a href="#contact">Enquire Now ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Luxury apartment interior">
+          <div class="experience-box"><strong>Luxury</strong><span>In every detail</span></div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">WELCOME TO DAMMYLUXURYHOMES</span>
+          <h2>Your Comfort.<br>Our <span>Priority.</span></h2>
+          <p>We make it easier to discover beautiful spaces and exclusive experiences. Whether you're planning a getaway, business trip or special occasion, we're here to help you find the right experience.</p>
+          <div class="trust-list">
+            <p>✓ Carefully selected properties</p>
+            <p>✓ Personalised booking assistance</p>
+            <p>✓ Comfortable luxury experiences</p>
+            <p>✓ Dedicated customer support</p>
+          </div>
+          <a href="#contact" class="btn btn-gold">Get In Touch ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="amenities-section section">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-label">COMFORT IN EVERY DETAIL</span><h2>Premium Amenities</h2><p>Facilities that make every stay special.</p></div>
+        </div>
+        <div class="amenities-grid">
+          <div class="amenity">📶<span>Free Wi-Fi</span></div>
+          <div class="amenity">❄️<span>Air Conditioning</span></div>
+          <div class="amenity">📺<span>Smart TV</span></div>
+          <div class="amenity">🍽️<span>Fully Equipped Kitchen</span></div>
+          <div class="amenity">🚗<span>Parking Space</span></div>
+          <div class="amenity">🛡️<span>Security</span></div>
+          <div class="amenity">🧹<span>Cleaning Services</span></div>
+          <div class="amenity">🛋️<span>Comfortable Living</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-label">GUEST EXPERIENCES</span><h2>What Guests Say</h2><p>Discover the experience of staying with us.</p></div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“A beautiful experience. The apartment was comfortable and well presented.”</p><strong>Guest Review</strong><span>Lagos</span></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“The booking experience was smooth and the space was lovely.”</p><strong>Guest Review</strong><span>Abuja</span></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“A wonderful stay. I would definitely consider booking again.”</p><strong>Guest Review</strong><span>Nigeria</span></article>
+        </div>
+        <p class="demo-note">Sample testimonials for demonstration. Replace with verified guest reviews.</p>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-inner">
+        <div><span class="section-label">LET'S PLAN YOUR NEXT STAY</span><h2>Ready for a Luxury Experience?</h2><p>Speak with our team and let us help you make your next experience special.</p></div>
+        <a href="https://wa.me/2349010724342" target="_blank" class="btn btn-gold">Contact Us on WhatsApp ↗</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><span class="logo-icon">⌂</span><span><strong>DammyLuxuryHomes</strong><small>SHORTLETS • LUXURY APARTMENTS</small></span></a>
+        <p>Stay in Comfort. Live in Luxury.</p>
+      </div>
+      <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#apartments">Apartments</a><a href="#services">Services</a><a href="#about">About Us</a></div>
+      <div><h4>Contact Us</h4><a href="tel:09010724342">09010724342</a><a href="https://wa.me/2349010724342">WhatsApp</a><a href="#contact">Enquiries</a></div>
+      <div><h4>Follow Us</h4><a href="#">TikTok</a><a href="#">Instagram</a><a href="#">Facebook</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 DammyLuxuryHomes. All rights reserved.</div>
+  </footer>
+
+  <a href="https://wa.me/2349010724342" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">☏</a>
+
+  <div class="modal" id="propertyModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
